@@ -5,10 +5,10 @@ Iceberg gives mods the ability to easily "select" items based on a given string.
 Selectors generally consist of a symbol followed by some text.  Please see the definitions below to see all supported options.
 
 * **Item name**
-  - You can just use the item's underlying ID to match a specific item.  Including the mod name is required for non-vanilla items.
+  - You can just use the item's underlying ID to match a specific item.  Including the mod ID is required for non-vanilla items.
   - **Examples**: "minecraft:stick", "iron_ore"
-* **Tag**
-  - $ followed by an item tag name.  Will match all items with the given item tag.
+* **Item tag**
+  - $ followed by an item tag name.  Will match all items with the given item tag.  Mod ID is optional for vanilla tags.  See [this page](https://gist.github.com/AHilyard/77389580e271a18280ed9673219d6a30) for a list of all built-in item tags.  (Ones starting with "forge:" are only available on Forge).
   - **Examples**: "$forge:stone", "$planks"
 * **Mod name**
   - @ followed by a mod identifier.  Will match all items from the given mod.
