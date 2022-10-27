@@ -20,11 +20,11 @@ Selectors generally consist of a symbol followed by some text.  Please see the d
   - \# followed by a color hex code, the hex code must match exactly.  This will match all items with a tooltip name color that matches the given color code.
   - **Examples**: "#23F632"
 * **Display name**
-  - % followed by any text.  Will match any item with this text in its tooltip name.  Note, this is CASE SENSITIVE and _any_ text you enter will be matches against, including spaces.
+  - % followed by any text.  Will match any item with this text in its tooltip name.  Note, this is CASE SENSITIVE and _any_ text you enter will be matched against, including spaces.
   - **Examples**: "%Netherite", "%Spruce"
 * **Tooltip text**
   - ^ followed by any text.  Will match any item with this text anywhere in the tooltip text (besides the name).  Like above, this is CASE SENSITIVE and all text will be matched against.
   - **Examples**: "^Legendary", "^Damage"
 * **NBT tag**
-  - & followed by NBT tag name, and optionally a comparator (=, >, <, or !=) followed by a value, in the format <tag><comparator><value> or just <tag>.  Matches any item with an NBT tag with a name that matches the given tag and, if applicable, has a value that matches the given comparison.
+  - & followed by NBT tag name, and optionally a comparator (=, >, <, or !=) followed by a value, in the format "&\<tag\>\<comparator\>\<value\>" or just "&\<tag\>".  Matches any item with an NBT tag with a name that matches the given tag and, if applicable, has a value that matches the given comparison.
   - **Examples**: "&Damage=0", "&Tier>1", "&map!=128", "&Enchantments"
