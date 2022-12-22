@@ -4,7 +4,8 @@ Iceberg gives mods the ability to easily "select" items based on a given string.
 
 Selectors generally consist of a symbol followed by some text.  Please see the definitions below to see all supported options.
 
-* **Item name**
+### All Iceberg versions
+* **Item ID**
   - You can just use the item's underlying ID to match a specific item.  Including the mod ID is required for non-vanilla items.
   - **Examples**: "minecraft:stick", "iron_ore"
 * **Item tag**
@@ -28,3 +29,14 @@ Selectors generally consist of a symbol followed by some text.  Please see the d
 * **NBT tag**
   - & followed by NBT tag name, and optionally a comparator (=, >, <, or !=) followed by a value, in the format "&\<tag\>\<comparator\>\<value\>" or just "&\<tag\>".  Matches any item with an NBT tag with a name that matches the given tag and, if applicable, has a value that matches the given comparison.
   - **Examples**: "&Damage=0", "&Tier>1", "&map!=128", "&Enchantments"
+
+### Iceberg versions 1.1.0+
+* **Wildcard**
+  - Using an asterisk by itself (*) will simply match every item.
+  - **Examples**: "*"
+* **Negation**
+  - ~ followed by any selector above.  This selector will be negated, matching every item that does NOT match the selector.
+  - **Examples**: "~@minecraft", "~!uncommon"
+* **Combining selectors**
+  - Any number of selectors can be combined by separating them with a plus sign.  This will cause all selectors to be evaluated with an AND operation.
+  - **Examples**: "minecraft:diamond_sword+&Enchantments" (matches any enchanted diamond sword), "shears+~!common+&Damage=0" (matches shears with a rarity that's not common and is undamaged)
