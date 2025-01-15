@@ -15,7 +15,7 @@ Selectors generally consist of a symbol followed by some text.  Please see the d
   - @ followed by a mod identifier.  Will match all items from the given mod.
   - **Examples**: `"@spoiledeggs"`
 * **Rarity**
-  - ! followed by an item rarity.  Matches all items with the given _vanilla_ rarity.  See [this minecraft wiki page](https://minecraft.fandom.com/wiki/Rarity#Tiers) for info about rarities.
+  - ! followed by an item rarity.  Matches all items with the given _vanilla_ rarity.  See [this minecraft wiki page](https://minecraft.wiki/w/Rarity#Tiers) for info about rarities.
   - **Examples**: `"!common"`, `"!uncommon"`, `"!rare"`, `"!epic"`
 * **Item name color**
   - \# followed by a color hex code, the hex code must match exactly.  This will match all items with a tooltip name color that matches the given color code.
